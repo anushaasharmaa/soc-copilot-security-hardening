@@ -1,0 +1,78 @@
+# Runs the security checks from the baseline assessment on every push and pull request,
+# so a regression (a vulnerable dependency, a leaked secret, a broken auth check) fails the build.
+name: security
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 3 * * 1"   # weekly, to catch newly published CVEs in unchanged dependencies
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    name: Backend security tests (pytest)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-dev.txt
+      - run: python -m pytest
+
+  sast:
+    name: Static analysis (Bandit + Semgrep)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install bandit==1.9.4 semgrep
+      - name: Bandit (medium and higher fail the build)
+        run: bandit -r backend -x backend/tests -ll
+      - name: Semgrep
+        run: semgrep scan --config p/python --config p/flask --config p/react --config p/secrets --metrics=off --error .
+
+  dependencies:
+    name: Dependency scanning (pip-audit, Trivy, npm audit)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pip-audit==2.10.1
+      - run: pip-audit -r backend/requirements.txt
+      - name: Trivy (high and critical fail the build)
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          scan-type: fs
+          scanners: vuln,secret,misconfig
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: "1"
+        env:
+          TRIVY_INCLUDE_DEV_DEPS: "true"   # Trivy skips npm devDependencies by default; the baseline missed 4 high CVEs that way
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: npm ci && npm audit --audit-level=high
+        working-directory: frontend
+
+  secrets:
+    name: Secret scanning (Gitleaks)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

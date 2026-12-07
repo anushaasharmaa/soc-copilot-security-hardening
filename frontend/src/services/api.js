@@ -8,6 +8,72 @@
 // In prod: VITE_API_URL = Render URL → Flask routes are at /upload, /parse, etc. (no /api prefix).
 const API_BASE = import.meta.env.VITE_API_URL || '/api';
 
+/* ---------------------------------------------------------------------------
+ * Authentication (security fix F1)
+ * The backend issues a signed, time-limited token at /auth/login. It is sent as
+ * "Authorization: Bearer <token>" on every request. It is kept in sessionStorage,
+ * which is cleared when the tab closes, and never in a cookie (so no CSRF).
+ * ------------------------------------------------------------------------- */
+const SESSION_KEY = 'soc_copilot_session';
+export const AUTH_EXPIRED_EVENT = 'soc-copilot-auth-expired';
+
+export function getSession() {
+  try {
+    return JSON.parse(sessionStorage.getItem(SESSION_KEY) || 'null');
+  } catch {
+    return null;
+  }
+}
+
+export function clearSession() {
+  sessionStorage.removeItem(SESSION_KEY);
+}
+
+function authHeaders(extra = {}) {
+  const session = getSession();
+  return session?.token ? { ...extra, Authorization: `Bearer ${session.token}` } : extra;
+}
+
+function handleUnauthorized(status) {
+  if (status === 401) {
+    clearSession();
+    window.dispatchEvent(new Event(AUTH_EXPIRED_EVENT));
+  }
+}
+
+export async function login(username, password) {
+  const response = await fetch(`${API_BASE}/auth/login`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ username, password }),
+  });
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) {
+    throw new Error(data.error || `Login failed with status ${response.status}`);
+  }
+  const session = { token: data.token, username: data.username, role: data.role };
+  sessionStorage.setItem(SESSION_KEY, JSON.stringify(session));
+  return session;
+}
+
+export function logout() {
+  clearSession();
+}
+
+async function postJson(path, payload, label) {
+  const response = await fetch(`${API_BASE}${path}`, {
+    method: 'POST',
+    headers: authHeaders({ 'Content-Type': 'application/json' }),
+    body: JSON.stringify(payload),
+  });
+  if (!response.ok) {
+    handleUnauthorized(response.status);
+    const errorData = await response.json().catch(() => ({}));
+    throw new Error(errorData.error || `${label} failed with status ${response.status}`);
+  }
+  return response.json();
+}
+
 export async function uploadLogFile(file, onUploadProgress) {
   const formData = new FormData();
   formData.append('file', file);
@@ -15,6 +81,10 @@ export async function uploadLogFile(file, onUploadProgress) {
   return new Promise((resolve, reject) => {
     const xhr = new XMLHttpRequest();
     xhr.open('POST', `${API_BASE}/upload`);
+    const session = getSession();
+    if (session?.token) {
+      xhr.setRequestHeader('Authorization', `Bearer ${session.token}`);
+    }
 
     xhr.upload.onprogress = (event) => {
       if (event.lengthComputable && typeof onUploadProgress === 'function') {
@@ -34,6 +104,7 @@ export async function uploadLogFile(file, onUploadProgress) {
       if (xhr.status >= 200 && xhr.status < 300) {
         resolve(responseData);
       } else {
+        handleUnauthorized(xhr.status);
         reject(new Error(responseData.error || `Upload failed with status ${xhr.status}`));
       }
     };
@@ -52,10 +123,12 @@ export async function parseLogFile(file) {
 
   const response = await fetch(`${API_BASE}/parse`, {
     method: 'POST',
+    headers: authHeaders(),
     body: formData,
   });
 
   if (!response.ok) {
+    handleUnauthorized(response.status);
     const errorData = await response.json().catch(() => ({}));
     throw new Error(errorData.error || `Parsing failed with status ${response.status}`);
   }
@@ -64,20 +137,7 @@ export async function parseLogFile(file) {
 }
 
 export async function extractIOCs(parsedLogs) {
-  const response = await fetch(`${API_BASE}/ioc`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(parsedLogs),
-  });
-
-  if (!response.ok) {
-    const errorData = await response.json().catch(() => ({}));
-    throw new Error(errorData.error || `IOC extraction failed with status ${response.status}`);
-  }
-
-  return response.json();
+  return postJson('/ioc', parsedLogs, 'IOC extraction');
 }
 
 export async function analyzeThreats(parsedLogs, iocs = null) {
@@ -88,20 +148,7 @@ export async function analyzeThreats(parsedLogs, iocs = null) {
     payload.iocs = iocs;
   }
 
-  const response = await fetch(`${API_BASE}/analyze`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(payload),
-  });
-
-  if (!response.ok) {
-    const errorData = await response.json().catch(() => ({}));
-    throw new Error(errorData.error || `Threat analysis failed with status ${response.status}`);
-  }
-
-  return response.json();
+  return postJson('/analyze', payload, 'Threat analysis');
 }
 
 export async function generateReport(analysis, parsedLogs = null) {
@@ -112,20 +159,7 @@ export async function generateReport(analysis, parsedLogs = null) {
     payload.logs = parsedLogs;
   }
 
-  const response = await fetch(`${API_BASE}/report`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify(payload),
-  });
-
-  if (!response.ok) {
-    const errorData = await response.json().catch(() => ({}));
-    throw new Error(errorData.error || `Report generation failed with status ${response.status}`);
-  }
-
-  return response.json();
+  return postJson('/report', payload, 'Report generation');
 }
 
 export async function runIncidentWorkflow(file, onProgress) {

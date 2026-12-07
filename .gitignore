@@ -52,3 +52,9 @@ data/sample_logs/*
 !data/sample_logs/.gitkeep
 data/uploads/*
 !data/uploads/.gitkeep
+
+# SOC Copilot security hardening: never commit user accounts, audit trail or local evidence
+data/users.json
+data/users.json.tmp
+data/audit.log
+evidence/**/server.log

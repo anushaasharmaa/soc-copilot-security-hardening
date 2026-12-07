@@ -1,59 +1,37 @@
-from flask import Blueprint, request, jsonify
-from services.threat_analysis_service import analyze_threats
+from flask import Blueprint, jsonify, request
+
+from security.audit import audit
+from security.auth import require_auth
+from security.rate_limit import rate_limited
 from services.gemini_service import extract_iocs_from_logs
-import logging
+from services.llm_client import LLMFailure
+from services.threat_analysis_service import analyze_threats
 
-logger = logging.getLogger(__name__)
+analyze_bp = Blueprint("analyze", __name__)
 
-analyze_bp = Blueprint('analyze', __name__)
 
-@analyze_bp.route('/analyze', methods=['POST'])
+@analyze_bp.route("/analyze", methods=["POST"])
+@require_auth("analyst", "admin")
+@rate_limited("llm", "RATE_LIMIT_LLM")
 def threat_analysis():
-    try:
-        # 1. Verify JSON payload
-        if not request.is_json:
-            return jsonify({"error": "Request body must be JSON"}), 400
-            
-        payload = request.get_json()
-        
-        # 2. Extract logs from payload
-        if 'logs' not in payload:
-            return jsonify({"error": "Missing required field 'logs'"}), 400
-            
-        logs = payload['logs']
-        if not isinstance(logs, list):
-            if isinstance(logs, dict):
-                logs = [logs]
-            else:
-                return jsonify({"error": "Invalid format. 'logs' must be a JSON list of parsed events."}), 400
-                
-        # 3. Handle optional IOCs payload (extract dynamically if omitted)
-        iocs = payload.get('iocs')
-        if not iocs or not isinstance(iocs, dict):
-            logger.info("Optional 'iocs' field missing or invalid. Attempting dynamic extraction...")
-            try:
-                iocs = extract_iocs_from_logs(logs)
-            except Exception as ioce:
-                logger.warning(f"Dynamic IOC extraction skipped/failed: {ioce}. Falling back to empty IOC lists.")
-                iocs = {"ips": [], "domains": [], "urls": [], "emails": [], "hashes": [], "cves": []}
-                
-        # 4. Perform threat analysis
+    payload = request.get_json(silent=True)
+    if not isinstance(payload, dict):
+        return jsonify({"error": "Request body must be a JSON object"}), 400
+    if "logs" not in payload:
+        return jsonify({"error": "Missing required field 'logs'"}), 400
+
+    logs = payload["logs"]
+    iocs = payload.get("iocs")
+    if not isinstance(iocs, dict):
         try:
-            analysis = analyze_threats(logs, iocs)
-            return jsonify(analysis), 200
-        except ValueError as ve:
-            logger.error(f"Configuration error: {ve}")
-            return jsonify({
-                "error": "Gemini API service is not configured. Please ensure GEMINI_API_KEY is defined.",
-                "details": str(ve)
-            }), 503
-        except Exception as e:
-            logger.exception("Gemini API threat analysis failed")
-            return jsonify({
-                "error": "Failed to communicate with Gemini API or parse threat analysis response.",
-                "details": str(e)
-            }), 502
-            
-    except Exception as e:
-        logger.exception("An error occurred during threat analysis invocation")
-        return jsonify({"error": f"An internal server error occurred: {str(e)}"}), 500
+            iocs = extract_iocs_from_logs(logs)
+        except LLMFailure:  # analysis can still run without IOCs
+            iocs = {"ips": [], "domains": [], "urls": [], "emails": [], "hashes": [], "cves": []}
+
+    analysis = analyze_threats(logs, iocs)
+    audit("threat.analyze", detail={
+        "severity": analysis["severity"],
+        "risk_score": analysis["risk_score"],
+        "prompt_injection_suspected": analysis["prompt_injection_suspected"],
+    })
+    return jsonify(analysis), 200

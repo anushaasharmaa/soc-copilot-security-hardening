@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Shield, Key, User, Lock, AlertCircle, Eye, EyeOff } from 'lucide-react';
+import { login } from '../services/api';
 
 export default function Login({ onLogin }) {
   const [username, setUsername] = useState('');
@@ -8,20 +9,25 @@ export default function Login({ onLogin }) {
   const [error, setError] = useState('');
   const [isLoading, setIsLoading] = useState(false);
 
-  const handleSubmit = (e) => {
+  // Security fix F1: the old version accepted any non-empty username and password
+  // without contacting the server. Credentials are now checked by the backend.
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError('');
+    if (!username.trim() || !password) {
+      setError('Please enter a valid username and password.');
+      return;
+    }
     setIsLoading(true);
-
-    // Basic mock authentication for premium SOC portal feel
-    setTimeout(() => {
-      if (username.trim() && password.trim()) {
-        onLogin(username);
-      } else {
-        setError('Please enter a valid username and password.');
-      }
+    try {
+      const session = await login(username.trim(), password);
+      setPassword('');
+      onLogin(session);
+    } catch (err) {
+      setError(err.message || 'Login failed.');
+    } finally {
       setIsLoading(false);
-    }, 1200);
+    }
   };
 
   return (

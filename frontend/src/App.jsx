@@ -1,28 +1,43 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Shield, Upload, Activity, FileText, LogOut, LayoutDashboard } from 'lucide-react';
 import Login from './components/Login';
 import Dashboard from './components/Dashboard';
 import UploadLogs from './components/UploadLogs';
 import AnalysisResults from './components/AnalysisResults';
 import IncidentReport from './components/IncidentReport';
+import { AUTH_EXPIRED_EVENT, getSession, logout } from './services/api';
 import './App.css';
 
 export default function App() {
-  const [user, setUser] = useState(null); // 'username' when logged in
+  // Session from the backend: { token, username, role }. Restored after a page reload.
+  const [session, setSession] = useState(() => getSession());
+  const user = session?.username || null;
   const [page, setPage] = useState('dashboard'); // dashboard | upload | analysis | report
   const [uploadedData, setUploadedData] = useState(null); // { filename, parsedLogs, extractedIocs, threatAnalysis, incidentReport }
   const [notification, setNotification] = useState(null);
 
-  const handleLogin = (username) => {
-    setUser(username);
+  const handleLogin = (newSession) => {
+    setSession(newSession);
   };
 
   const handleLogout = () => {
-    setUser(null);
+    logout();
+    setSession(null);
     setPage('dashboard');
     setUploadedData(null);
     setNotification(null);
   };
+
+  // If the server rejects the token (expired, user removed), return to the login screen.
+  useEffect(() => {
+    const onExpired = () => {
+      setSession(null);
+      setPage('dashboard');
+      setUploadedData(null);
+    };
+    window.addEventListener(AUTH_EXPIRED_EVENT, onExpired);
+    return () => window.removeEventListener(AUTH_EXPIRED_EVENT, onExpired);
+  }, []);
 
   const handleUploadSuccess = (data) => {
     setUploadedData(data);

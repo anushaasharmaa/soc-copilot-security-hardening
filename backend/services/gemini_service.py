@@ -1,77 +1,58 @@
-import os
+"""
+IOC (indicator of compromise) extraction with Gemini, plus checks on what the model returns.
+
+Security changes:
+  * Logs are size-checked and wrapped as untrusted data (security/llm_guard.py).
+  * Grounding check: an IOC is kept only if it really appears in the submitted logs and has a valid
+    format (real IP address, 32/40/64-hex hash, CVE-YYYY-NNNN...). The model can therefore not
+    invent indicators, and injected text cannot make it report fake ones that are not in the data.
+"""
+import ipaddress
 import json
-import logging
-import google.generativeai as genai
-from config import config
+import re
 
-logger = logging.getLogger(__name__)
+from flask import current_app
 
-# Initialize Gemini if key is provided
-if config.GEMINI_API_KEY:
-    genai.configure(api_key=config.GEMINI_API_KEY)
-else:
-    logger.warning("GEMINI_API_KEY is not set in environment or config.")
+from security.llm_guard import render_prompt, sanitize_events
+from services.llm_client import generate_json, load_prompt
 
-def extract_iocs_from_logs(parsed_logs: list[dict]) -> dict:
-    """
-    Calls Google's Gemini API to extract Indicators of Compromise (IOCs) from parsed logs.
-    """
-    default_response = {
-        "ips": [],
-        "domains": [],
-        "urls": [],
-        "emails": [],
-        "hashes": [],
-        "cves": []
-    }
-    
-    if not config.GEMINI_API_KEY:
-        raise ValueError("Gemini API key is missing. Please set GEMINI_API_KEY in your environment.")
-        
-    try:
-        # Load prompt template
-        prompt_path = os.path.join(os.path.dirname(__file__), "../prompts/ioc_prompt.txt")
-        if not os.path.exists(prompt_path):
-            raise FileNotFoundError(f"Prompt template file not found at {prompt_path}")
-            
-        with open(prompt_path, "r") as f:
-            prompt_template = f.read()
-            
-        # Format the prompt with logs JSON
-        formatted_prompt = prompt_template.replace("{logs}", json.dumps(parsed_logs, indent=2))
-        
-        # Configure model (Gemini 3.1 Flash Lite supports structured JSON mode)
-        model = genai.GenerativeModel(
-            model_name="gemini-3.1-flash-lite",
-            generation_config={"response_mime_type": "application/json"}
-        )
-        
-        # Call Gemini API
-        response = model.generate_content(formatted_prompt)
-        
-        if response and response.text:
-            cleaned_text = response.text.strip()
-            # Safety cleanup of markdown blocks if they persist
-            if cleaned_text.startswith("```json"):
-                cleaned_text = cleaned_text[7:]
-            if cleaned_text.endswith("```"):
-                cleaned_text = cleaned_text[:-3]
-            cleaned_text = cleaned_text.strip()
-            
-            result = json.loads(cleaned_text)
-            
-            # Ensure the response adheres strictly to the required schema
-            final_res = {}
-            for key, val in default_response.items():
-                if key in result and isinstance(result[key], list):
-                    # Filter out non-string items or sanitize
-                    final_res[key] = [str(x) for x in result[key] if x is not None]
-                else:
-                    final_res[key] = []
-            return final_res
-        else:
-            raise Exception("Empty text response received from Gemini API")
-            
-    except Exception as e:
-        logger.exception("Exception occurred in gemini_service during IOC extraction")
-        raise e
+IOC_KEYS = ("ips", "domains", "urls", "emails", "hashes", "cves")
+
+_VALIDATORS = {
+    "domains": re.compile(r"^(?=.{4,253}$)([a-z0-9](-?[a-z0-9])*\.)+[a-z]{2,63}$", re.IGNORECASE),
+    "urls": re.compile(r"^(https?|ftp)://[^\s]{3,2000}$", re.IGNORECASE),
+    "emails": re.compile(r"^[^@\s]{1,64}@[^@\s]{3,255}$"),
+    "hashes": re.compile(r"^([a-f0-9]{32}|[a-f0-9]{40}|[a-f0-9]{64})$", re.IGNORECASE),
+    "cves": re.compile(r"^CVE-\d{4}-\d{4,7}$", re.IGNORECASE),
+}
+
+
+def _valid(kind: str, value: str) -> bool:
+    if kind == "ips":
+        try:
+            ipaddress.ip_address(value)
+            return True
+        except ValueError:
+            return False
+    return bool(_VALIDATORS[kind].match(value))
+
+
+def ground_iocs(result: dict, logs: list[dict]) -> dict:
+    haystack = json.dumps(logs, ensure_ascii=False).lower()
+    grounded = {}
+    for kind in IOC_KEYS:
+        values = result.get(kind) if isinstance(result.get(kind), list) else []
+        kept = []
+        for value in values[:200]:
+            value = str(value).strip()
+            if value and _valid(kind, value) and value.lower() in haystack and value not in kept:
+                kept.append(value)
+        grounded[kind] = kept
+    return grounded
+
+
+def extract_iocs_from_logs(parsed_logs) -> dict:
+    cfg = current_app.config
+    logs = sanitize_events(parsed_logs, cfg["MAX_EVENTS"], cfg["MAX_FIELD_CHARS"])
+    prompt = render_prompt(load_prompt("ioc_prompt.txt"), logs=logs)
+    return ground_iocs(generate_json(prompt), logs)

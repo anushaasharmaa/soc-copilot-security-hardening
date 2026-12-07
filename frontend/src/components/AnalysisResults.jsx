@@ -40,6 +40,18 @@ export default function AnalysisResults({ uploadedData, onNavigate, onReset }) {
         )}
       </div>
 
+      {/* Security fix F5: show when the backend's prompt-injection guardrail fired */}
+      {analysis.requires_human_review && (
+        <div role="alert" style={styles.reviewBanner}>
+          <AlertIcon size={18} style={{ flexShrink: 0 }} />
+          <span>
+            {analysis.prompt_injection_suspected
+              ? `ANALYST REVIEW REQUIRED: ${analysis.injection_indicators?.length === 1 ? '1 log entry contains' : `${analysis.injection_indicators?.length || 0} log entries contain`} text that tries to instruct the AI. Severity was raised to at least HIGH; verify against the raw logs.`
+              : 'ANALYST REVIEW REQUIRED: the AI returned an invalid classification, so a safe default was used.'}
+          </span>
+        </div>
+      )}
+
       <div style={styles.layout}>
         {/* Left pane: Threat Gauges & Indicators */}
         <div style={styles.leftPane}>
@@ -178,6 +190,19 @@ export default function AnalysisResults({ uploadedData, onNavigate, onReset }) {
 }
 
 const styles = {
+  reviewBanner: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: '10px',
+    padding: '12px 16px',
+    marginBottom: '20px',
+    border: '1px solid #f97316',
+    borderRadius: '8px',
+    backgroundColor: 'rgba(249, 115, 22, 0.12)',
+    color: '#fdba74',
+    fontSize: '13px',
+    letterSpacing: '0.5px',
+  },
   container: {
     display: 'flex',
     flexDirection: 'column',

@@ -104,7 +104,8 @@ def parse_windows_event_log(content: str) -> dict:
 
     # Extract IPs
     ip_matches = re.findall(r'\b\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}\b', content)
-    ips = [ip for ip in ip_matches if ip != "0.0.0.0" and ip != "255.255.255.255"]
+    # Bandit B104 false positive: this filters a parsed IP string out of the results; nothing is bound.
+    ips = [ip for ip in ip_matches if ip != "0.0.0.0" and ip != "255.255.255.255"]  # nosec B104
     if len(ips) > 0:
         standard_log["source_ip"] = ips[0]
     if len(ips) > 1:

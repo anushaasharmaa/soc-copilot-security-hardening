@@ -1,0 +1,7 @@
+# Direct dependencies only: the packages the backend actually imports, plus the production server.
+# requirements.txt is the fully pinned lock file generated from these (pip freeze of a clean venv).
+Flask
+flask-cors
+python-dotenv
+google-generativeai
+gunicorn
