@@ -19,7 +19,7 @@ paths:
             schema:
               type: object
               properties:
-                username: { type: string, example: "analyst1" }
+                username: { type: string, example: "zap-probe-user" }
                 password: { type: string, example: "wrong-password-example" }
       responses:
         "200": { description: Token }

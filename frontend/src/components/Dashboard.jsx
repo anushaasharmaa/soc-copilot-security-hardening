@@ -109,7 +109,7 @@ export default function Dashboard({ uploadedData, onNavigate, onReset }) {
         </div>
       </div>
 
-      <div style={styles.spanEight}>
+      <div className="span-eight" style={styles.spanEight}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
           <div className="card">
             <div className="card-title">
@@ -186,7 +186,7 @@ export default function Dashboard({ uploadedData, onNavigate, onReset }) {
         </div>
       </div>
 
-      <div style={styles.spanFour}>
+      <div className="span-four" style={styles.spanFour}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
           <div className="card">
             <div className="card-title">
@@ -293,18 +293,10 @@ const styles = {
   spanFull: {
     gridColumn: 'span 12',
   },
-  spanEight: {
-    gridColumn: 'span 8',
-    '@media (max-width: 1024px)': {
-      gridColumn: 'span 12',
-    },
-  },
-  spanFour: {
-    gridColumn: 'span 4',
-    '@media (max-width: 1024px)': {
-      gridColumn: 'span 12',
-    },
-  },
+  // Column spans and their narrow-screen override live in index.css (.span-eight / .span-four):
+  // inline styles cannot hold @media rules.
+  spanEight: {},
+  spanFour: {},
   welcomeCard: {
     display: 'flex',
     justifyContent: 'space-between',

@@ -1,0 +1,29 @@
+# Render blueprint for the hardened backend. Secrets are marked sync: false so they are entered in the
+# Render dashboard and never stored in this repository.
+services:
+  - type: web
+    name: soc-copilot-ai
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 1 wsgi:app
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.1"
+      - key: SECRET_KEY
+        generateValue: true          # Render creates a random value
+      - key: USERS_JSON
+        sync: false                  # paste output of: python manage_users.py hash <name> --role admin
+      - key: ALLOWED_ORIGINS
+        value: https://soc-copilot-ai.vercel.app
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: DEBUG
+        value: "false"
+      - key: LLM_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: RATE_LIMIT_LLM
+        value: "5"

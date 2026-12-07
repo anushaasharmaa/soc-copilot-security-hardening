@@ -45,9 +45,18 @@ def _users_file() -> str:
 
 
 def load_users(path: str | None = None) -> dict:
+    """Users come from the users file; if there is none, from the USERS_JSON environment variable.
+
+    USERS_JSON is for hosts without a persistent disk or shell (e.g. Render free tier). It holds only
+    password *hashes* (make them with `python manage_users.py hash <name> --role <role>`), never passwords.
+    """
     path = path or _users_file()
     if not os.path.exists(path):
-        return {}
+        try:
+            users = json.loads(os.environ.get("USERS_JSON", "") or "{}")
+        except json.JSONDecodeError:
+            return {}
+        return users if isinstance(users, dict) else {}
     with open(path, "r", encoding="utf-8") as f:
         return json.load(f)
 

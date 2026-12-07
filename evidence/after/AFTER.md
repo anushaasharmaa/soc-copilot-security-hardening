@@ -17,19 +17,21 @@ the run; their passwords were never written into the repository or any evidence 
 | Trivy, Python dependencies | **180 CVEs** (7 critical, 74 high, 60 medium, 39 low) | **0** |
 | pip-audit | not run | 0 known vulnerabilities |
 | npm audit (frontend, incl. dev dependencies) | **4 high** (vite, postcss, nanoid, source-map-js) | **0** |
-| OWASP ZAP API scan | 115 pass, 7 warnings (1 medium, 4 low, 2 other) | 119 pass, 2 warnings (0 medium, 2 low), scanned while logged in as admin |
-| Automated security tests | none existed | 63 pytest tests, all passing |
+| OWASP ZAP API scan | 115 pass, 7 warnings (1 medium, 4 low, 2 other) | 120 pass, 1 warning (low: HTTP 503 with a generic message), scanned while logged in as admin |
+| Automated security tests | none existed | 65 pytest tests, all passing |
 
 Notes:
 * Semgrep found nothing in either run. It did not detect F2 or F4 in the baseline, which is a limitation worth
   discussing: those flaws came from configuration values, not code patterns.
 * Trivy skips npm development dependencies by default, so the baseline Trivy scan reported 0 frontend issues while
   `npm audit` found 4 high (recorded as F16). The CI pipeline now sets `TRIVY_INCLUDE_DEV_DEPS=true`.
-* ZAP's 2 remaining low warnings: HTTP 503 from `/ioc` and `/analyze` (no model configured during that scan; the
-  response is a generic message), and `Cross-Origin-Resource-Policy: same-site`. The header was changed to
-  `same-origin` after the scan; the scan was not repeated.
-* For the ZAP run the per-user upload/LLM rate limits were raised so ZAP measured the application rather than the
-  throttle. The login limit was left at 5/minute; it blocked 236 of ZAP's requests.
+* ZAP was run twice after hardening. The first run (119 pass, 2 low warnings) flagged
+  `Cross-Origin-Resource-Policy: same-site`; the header was changed to `same-origin` and the scan repeated. The
+  final run (`evidence/zap-after/`) has 120 pass and 1 low warning: HTTP 503 from `/ioc` and `/analyze`, because no
+  model was configured during the scan. The response body is a generic message with no internal detail.
+* For the ZAP runs the per-user upload/LLM rate limits were raised so ZAP measured the application rather than the
+  throttle. The login limit was left at 5/minute; in the final run it blocked 235 of ZAP's login requests
+  (`evidence/zap-after/audit-during-scan.log`, the server's own audit log for that run).
 
 ## 2. Live probes, before and after
 
@@ -107,7 +109,8 @@ SHA-256, parse, IOC extraction, analysis with `prompt_injection_suspected: true`
 | F14 | Report IDs from `secrets.token_hex`, set by the server, not the model | `services/report_service.py` |
 | F15 | Dead `services/parser.py` removed | - |
 | F16 | Frontend dev dependencies patched with `npm audit fix` | `frontend/package-lock.json` |
-| CI | GitHub Actions: pytest, Bandit, Semgrep, pip-audit, Trivy (incl. dev deps), npm audit, Gitleaks; weekly re-scan | `.github/workflows/security.yml` (not yet run: needs a push) |
+| CI | GitHub Actions: pytest, Bandit, Semgrep, pip-audit, Trivy (incl. dev deps), npm audit, Gitleaks; weekly re-scan | `.github/workflows/security.yml` (all jobs pass on GitHub) |
+| Deploy | Render blueprint with secrets kept out of the repository; users supplied as scrypt hashes through `USERS_JSON`; single gunicorn worker so rate limits hold | `render.yaml`, `security/auth.py`, `manage_users.py hash` |
 
 ## 5. Residual risks and limitations
 
@@ -120,4 +123,6 @@ SHA-256, parse, IOC extraction, analysis with `prompt_injection_suspected: true`
 * No multi-factor authentication; no password-reset flow (admins reset passwords with `manage_users.py`).
 * The audit log is append-only by convention, not tamper-proof; ship it to a separate log server for integrity.
 * `google-generativeai` is Google's older SDK; migrating to the newer `google-genai` package is recommended.
-* The CI pipeline is written but has not run yet; it needs a push to GitHub.
+* The public deployment of the original project still runs the vulnerable version until it is redeployed from this
+  branch or taken down.
+* Render's disk is not persistent, so the audit log is lost on redeploy unless it is shipped elsewhere.

@@ -9,7 +9,7 @@ ZAP by [Checkmarx](https://checkmarx.com/).
 | --- | --- |
 | High | 0 |
 | Medium | 0 |
-| Low | 2 |
+| Low | 1 |
 | Informational | 3 |
 
 
@@ -39,7 +39,6 @@ ZAP by [Checkmarx](https://checkmarx.com/).
 | Name | Risk Level | Number of Instances |
 | --- | --- | --- |
 | A Server Error response code was returned by the server | Low | 2 |
-| Cross-Origin-Resource-Policy Header Missing or Invalid | Low | 3 |
 | A Client Error response code was returned by the server | Informational | 27 |
 | Authentication Request Identified | Informational | 1 |
 | Non-Storable Content | Informational | Systemic |
@@ -96,61 +95,6 @@ Instances: 2
 
 #### Source ID: 4
 
-### [ Cross-Origin-Resource-Policy Header Missing or Invalid ](https://www.zaproxy.org/docs/alerts/90004/)
-
-
-
-##### Low (Medium)
-
-### Description
-
-Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.
-
-* URL: http://host.docker.internal:5001/
-  * Node Name: `http://host.docker.internal:5001/`
-  * Method: `GET`
-  * Parameter: `Cross-Origin-Resource-Policy`
-  * Attack: ``
-  * Evidence: `same-site`
-  * Other Info: ``
-* URL: http://host.docker.internal:5001/audit%3Flimit=50
-  * Node Name: `http://host.docker.internal:5001/audit (limit)`
-  * Method: `GET`
-  * Parameter: `Cross-Origin-Resource-Policy`
-  * Attack: ``
-  * Evidence: `same-site`
-  * Other Info: ``
-* URL: http://host.docker.internal:5001/auth/me
-  * Node Name: `http://host.docker.internal:5001/auth/me`
-  * Method: `GET`
-  * Parameter: `Cross-Origin-Resource-Policy`
-  * Attack: ``
-  * Evidence: `same-site`
-  * Other Info: ``
-
-
-Instances: 3
-
-### Solution
-
-Ensure that the application/web server sets the Cross-Origin-Resource-Policy header appropriately, and that it sets the Cross-Origin-Resource-Policy header to 'same-origin' for all web pages.
-'same-site' is considered as less secured and should be avoided.
-If resources must be shared, set the header to 'cross-origin'.
-If possible, ensure that the end user uses a standards-compliant and modern web browser that supports the Cross-Origin-Resource-Policy header (https://caniuse.com/mdn-http_headers_cross-origin-resource-policy).
-
-### Reference
-
-
-* [ https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy ](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy)
-
-
-#### CWE Id: [ 693 ](https://cwe.mitre.org/data/definitions/693.html)
-
-
-#### WASC Id: 14
-
-#### Source ID: 3
-
 ### [ A Client Error response code was returned by the server ](https://www.zaproxy.org/docs/alerts/100000/)
 
 
@@ -163,8 +107,8 @@ A response code of 401 was returned by the server.
 This may indicate that the application is failing to handle unexpected input correctly.
 Raised by the 'Alert on HTTP Response Code Error' script
 
-* URL: http://host.docker.internal:5001/2239194971490021741
-  * Node Name: `http://host.docker.internal:5001/2239194971490021741`
+* URL: http://host.docker.internal:5001/2634463362396871120
+  * Node Name: `http://host.docker.internal:5001/2634463362396871120`
   * Method: `GET`
   * Parameter: ``
   * Attack: ``
@@ -198,8 +142,8 @@ Raised by the 'Alert on HTTP Response Code Error' script
   * Attack: ``
   * Evidence: `404`
   * Other Info: ``
-* URL: http://host.docker.internal:5001/auth/6005693057271616964
-  * Node Name: `http://host.docker.internal:5001/auth/6005693057271616964`
+* URL: http://host.docker.internal:5001/auth/3077766415328963494
+  * Node Name: `http://host.docker.internal:5001/auth/3077766415328963494`
   * Method: `GET`
   * Parameter: ``
   * Attack: ``
@@ -388,7 +332,7 @@ The given request has been identified as an authentication request. The 'Other I
   * Attack: ``
   * Evidence: `password`
   * Other Info: `userParam=username
-userValue=analyst1
+userValue=zap-probe-user
 passwordParam=password`
 
 
@@ -417,16 +361,23 @@ This is an informational alert rather than a vulnerability and so there is nothi
 
 The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.
 
-* URL: http://host.docker.internal:5001/auth/me
-  * Node Name: `http://host.docker.internal:5001/auth/me`
+* URL: http://host.docker.internal:5001/
+  * Node Name: `http://host.docker.internal:5001/`
   * Method: `GET`
   * Parameter: ``
   * Attack: ``
   * Evidence: `no-store`
   * Other Info: ``
-* URL: http://host.docker.internal:5001/analyze
-  * Node Name: `http://host.docker.internal:5001/analyze ()({logs:[{timestamp,username,source_ip,message}]})`
-  * Method: `POST`
+* URL: http://host.docker.internal:5001/audit%3Flimit=50
+  * Node Name: `http://host.docker.internal:5001/audit (limit)`
+  * Method: `GET`
+  * Parameter: ``
+  * Attack: ``
+  * Evidence: `no-store`
+  * Other Info: ``
+* URL: http://host.docker.internal:5001/auth/me
+  * Node Name: `http://host.docker.internal:5001/auth/me`
+  * Method: `GET`
   * Parameter: ``
   * Attack: ``
   * Evidence: `no-store`
@@ -438,15 +389,8 @@ The response contents are not storable by caching components such as proxy serve
   * Attack: ``
   * Evidence: `no-store`
   * Other Info: ``
-* URL: http://host.docker.internal:5001/ioc
-  * Node Name: `http://host.docker.internal:5001/ioc ()([{timestamp,username,source_ip,message}..])`
-  * Method: `POST`
-  * Parameter: ``
-  * Attack: ``
-  * Evidence: `no-store`
-  * Other Info: ``
-* URL: http://host.docker.internal:5001/upload
-  * Node Name: `http://host.docker.internal:5001/upload ()(multipart:file)`
+* URL: http://host.docker.internal:5001/parse
+  * Node Name: `http://host.docker.internal:5001/parse ()(multipart:file)`
   * Method: `POST`
   * Parameter: ``
   * Attack: ``

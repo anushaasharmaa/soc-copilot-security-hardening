@@ -1,4 +1,4 @@
-2026-12-07 07:50:42,427 Number of Imported URLs: 11
+2026-12-07 08:10:26,695 Number of Imported URLs: 11
 Total of 44 URLs
 PASS: Directory Browsing [0]
 PASS: Vulnerable JS Library (Powered by Retire.js) [10003]
@@ -103,6 +103,7 @@ PASS: Remote File Inclusion [7]
 PASS: Insecure JSF ViewState [90001]
 PASS: Java Serialization Object [90002]
 PASS: Sub Resource Integrity Attribute Missing [90003]
+PASS: Insufficient Site Isolation Against Spectre Vulnerability [90004]
 PASS: Charset Mismatch [90011]
 PASS: XSLT Injection [90017]
 PASS: Server Side Code Injection [90019]
@@ -122,8 +123,4 @@ PASS: Remote OS Command Injection (Time Based) [90037]
 WARN-NEW: A Server Error response code was returned by the server [100000] x 2 
 	http://host.docker.internal:5001/ioc (503 SERVICE UNAVAILABLE)
 	http://host.docker.internal:5001/analyze (503 SERVICE UNAVAILABLE)
-WARN-NEW: Cross-Origin-Resource-Policy Header Missing or Invalid [90004] x 3 
-	http://host.docker.internal:5001/auth/me (200 OK)
-	http://host.docker.internal:5001/audit?limit=50 (200 OK)
-	http://host.docker.internal:5001/ (200 OK)
-FAIL-NEW: 0	FAIL-INPROG: 0	WARN-NEW: 2	WARN-INPROG: 0	INFO: 0	IGNORE: 0	PASS: 119
+FAIL-NEW: 0	FAIL-INPROG: 0	WARN-NEW: 1	WARN-INPROG: 0	INFO: 0	IGNORE: 0	PASS: 120

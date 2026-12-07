@@ -1,8 +1,8 @@
 {
 	"@programName": "ZAP",
 	"@version": "2.17.1",
-	"@generated": "Mon, 7 Dec 2026 07:50:54",
-	"created": "2026-12-07T07:50:54.214555967Z",
+	"@generated": "Mon, 7 Dec 2026 08:10:32",
+	"created": "2026-12-07T08:10:32.297278804Z",
 	"insights":[
 		{
 			"level": "Low",
@@ -117,56 +117,6 @@
 					"sourceid": "10"
 				},
 				{
-					"pluginid": "90004",
-					"alertRef": "90004-1",
-					"alert": "Cross-Origin-Resource-Policy Header Missing or Invalid",
-					"name": "Cross-Origin-Resource-Policy Header Missing or Invalid",
-					"riskcode": "1",
-					"confidence": "2",
-					"riskdesc": "Low (Medium)",
-					"desc": "<p>Cross-Origin-Resource-Policy header is an opt-in header designed to counter side-channels attacks like Spectre. Resource should be specifically set as shareable amongst different origins.</p>",
-					"instances":[ 
-						{
-							"id": "166",
-							"uri": "http://host.docker.internal:5001/",
-							"nodeName": "http:\/\/host.docker.internal:5001\/",
-							"method": "GET",
-							"param": "Cross-Origin-Resource-Policy",
-							"attack": "",
-							"evidence": "same-site",
-							"otherinfo": ""
-						},
-						{
-							"id": "165",
-							"uri": "http://host.docker.internal:5001/audit?limit=50",
-							"nodeName": "http:\/\/host.docker.internal:5001\/audit (limit)",
-							"method": "GET",
-							"param": "Cross-Origin-Resource-Policy",
-							"attack": "",
-							"evidence": "same-site",
-							"otherinfo": ""
-						},
-						{
-							"id": "164",
-							"uri": "http://host.docker.internal:5001/auth/me",
-							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/me",
-							"method": "GET",
-							"param": "Cross-Origin-Resource-Policy",
-							"attack": "",
-							"evidence": "same-site",
-							"otherinfo": ""
-						}
-					],
-					"count": "3",
-					"systemic": false,
-					"solution": "<p>Ensure that the application/web server sets the Cross-Origin-Resource-Policy header appropriately, and that it sets the Cross-Origin-Resource-Policy header to 'same-origin' for all web pages.</p><p>'same-site' is considered as less secured and should be avoided.</p><p>If resources must be shared, set the header to 'cross-origin'.</p><p>If possible, ensure that the end user uses a standards-compliant and modern web browser that supports the Cross-Origin-Resource-Policy header (https://caniuse.com/mdn-http_headers_cross-origin-resource-policy).</p>",
-					"otherinfo": "",
-					"reference": "<p>https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cross-Origin-Embedder-Policy</p>",
-					"cweid": "693",
-					"wascid": "14",
-					"sourceid": "6"
-				},
-				{
 					"pluginid": "100000",
 					"alertRef": "100000-1",
 					"alert": "A Client Error response code was returned by the server",
@@ -177,9 +127,9 @@
 					"desc": "<p>A response code of 404 was returned by the server.</p><p>This may indicate that the application is failing to handle unexpected input correctly.</p><p>Raised by the 'Alert on HTTP Response Code Error' script</p>",
 					"instances":[ 
 						{
-							"id": "6",
-							"uri": "http://host.docker.internal:5001/2239194971490021741",
-							"nodeName": "http:\/\/host.docker.internal:5001\/2239194971490021741",
+							"id": "7",
+							"uri": "http://host.docker.internal:5001/2634463362396871120",
+							"nodeName": "http:\/\/host.docker.internal:5001\/2634463362396871120",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -187,7 +137,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2318",
+							"id": "2315",
 							"uri": "http://host.docker.internal:5001/actuator/health",
 							"nodeName": "http:\/\/host.docker.internal:5001\/actuator\/health",
 							"method": "GET",
@@ -197,7 +147,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2070",
+							"id": "2067",
 							"uri": "http://host.docker.internal:5001/audit/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/audit\/",
 							"method": "GET",
@@ -207,7 +157,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "9",
+							"id": "18",
 							"uri": "http://host.docker.internal:5001/auth",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth",
 							"method": "GET",
@@ -217,7 +167,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2072",
+							"id": "2069",
 							"uri": "http://host.docker.internal:5001/auth/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/",
 							"method": "GET",
@@ -227,9 +177,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "7",
-							"uri": "http://host.docker.internal:5001/auth/6005693057271616964",
-							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/6005693057271616964",
+							"id": "8",
+							"uri": "http://host.docker.internal:5001/auth/3077766415328963494",
+							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/3077766415328963494",
 							"method": "GET",
 							"param": "",
 							"attack": "",
@@ -237,7 +187,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2073",
+							"id": "2070",
 							"uri": "http://host.docker.internal:5001/auth/me/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/me\/",
 							"method": "GET",
@@ -247,7 +197,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1532",
+							"id": "1529",
 							"uri": "http://host.docker.internal:5001/computeMetadata/v1/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/computeMetadata\/v1\/",
 							"method": "GET",
@@ -257,7 +207,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1529",
+							"id": "1526",
 							"uri": "http://host.docker.internal:5001/latest/meta-data/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/latest\/meta-data\/",
 							"method": "GET",
@@ -267,7 +217,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1566",
+							"id": "1575",
 							"uri": "http://host.docker.internal:5001/metadata/instance",
 							"nodeName": "http:\/\/host.docker.internal:5001\/metadata\/instance",
 							"method": "GET",
@@ -277,7 +227,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1571",
+							"id": "1578",
 							"uri": "http://host.docker.internal:5001/metadata/v1",
 							"nodeName": "http:\/\/host.docker.internal:5001\/metadata\/v1",
 							"method": "GET",
@@ -287,7 +237,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1540",
+							"id": "1543",
 							"uri": "http://host.docker.internal:5001/opc/v1/instance/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/opc\/v1\/instance\/",
 							"method": "GET",
@@ -297,7 +247,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1552",
+							"id": "1556",
 							"uri": "http://host.docker.internal:5001/opc/v2/instance/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/opc\/v2\/instance\/",
 							"method": "GET",
@@ -307,7 +257,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "1574",
+							"id": "1584",
 							"uri": "http://host.docker.internal:5001/openstack/latest/meta_data.json",
 							"nodeName": "http:\/\/host.docker.internal:5001\/openstack\/latest\/meta_data.json",
 							"method": "GET",
@@ -317,7 +267,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2064",
+							"id": "2061",
 							"uri": "http://host.docker.internal:5001/analyze/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/analyze\/ ()({logs:[{timestamp,username,source_ip,message}]})",
 							"method": "POST",
@@ -337,7 +287,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "76",
+							"id": "124",
 							"uri": "http://host.docker.internal:5001/auth/login",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/login ()({username,password})",
 							"method": "POST",
@@ -347,7 +297,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2067",
+							"id": "2062",
 							"uri": "http://host.docker.internal:5001/auth/login/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/login\/ ()({username,password})",
 							"method": "POST",
@@ -357,7 +307,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2065",
+							"id": "2063",
 							"uri": "http://host.docker.internal:5001/ioc/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/ioc\/ ()([{timestamp,username,source_ip,message}..])",
 							"method": "POST",
@@ -377,7 +327,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2347",
+							"id": "2342",
 							"uri": "http://host.docker.internal:5001/parse",
 							"nodeName": "http:\/\/host.docker.internal:5001\/parse ()(multipart:rtobject)",
 							"method": "POST",
@@ -387,7 +337,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2066",
+							"id": "2065",
 							"uri": "http://host.docker.internal:5001/parse/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/parse\/ ()(multipart:file)",
 							"method": "POST",
@@ -407,7 +357,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2069",
+							"id": "2066",
 							"uri": "http://host.docker.internal:5001/report/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/report\/ ()({\"analysis\":\"{\"attack_type\":\"Brute Force\",\"severity\":\"High\"}\",\"logs\":[{\"timestamp\":\"Jan 10 10:00:01\",\"username\":\"root\",\"source_ip\":\"203.0.113.9\",\"message\":\"Zaproxy alias impedit expedita quisquam pariatur exercitationem. Nemo rerum eveniet dolores rem quia dignissimos.\"}]})",
 							"method": "POST",
@@ -427,7 +377,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2360",
+							"id": "2357",
 							"uri": "http://host.docker.internal:5001/upload",
 							"nodeName": "http:\/\/host.docker.internal:5001\/upload ()(multipart:rtobject)",
 							"method": "POST",
@@ -437,7 +387,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "2068",
+							"id": "2064",
 							"uri": "http://host.docker.internal:5001/upload/",
 							"nodeName": "http:\/\/host.docker.internal:5001\/upload\/ ()(multipart:file)",
 							"method": "POST",
@@ -467,20 +417,20 @@
 					"desc": "<p>The given request has been identified as an authentication request. The 'Other Info' field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to \"Auto-Detect\" then this rule will change the authentication to match the request identified.</p>",
 					"instances":[ 
 						{
-							"id": "77",
+							"id": "6",
 							"uri": "http://host.docker.internal:5001/auth/login",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/login ()({username,password})",
 							"method": "POST",
 							"param": "username",
 							"attack": "",
 							"evidence": "password",
-							"otherinfo": "userParam=username\nuserValue=analyst1\npasswordParam=password"
+							"otherinfo": "userParam=username\nuserValue=zap-probe-user\npasswordParam=password"
 						}
 					],
 					"count": "1",
 					"systemic": false,
 					"solution": "<p>This is an informational alert rather than a vulnerability and so there is nothing to fix.</p>",
-					"otherinfo": "<p>userParam=username</p><p>userValue=analyst1</p><p>passwordParam=password</p>",
+					"otherinfo": "<p>userParam=username</p><p>userValue=zap-probe-user</p><p>passwordParam=password</p>",
 					"reference": "<p>https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/</p>",
 					"cweid": "-1",
 					"wascid": "-1",
@@ -497,7 +447,27 @@
 					"desc": "<p>The response contents are not storable by caching components such as proxy servers. If the response does not contain sensitive, personal or user-specific information, it may benefit from being stored and cached, to improve performance.</p>",
 					"instances":[ 
 						{
-							"id": "154",
+							"id": "9",
+							"uri": "http://host.docker.internal:5001/",
+							"nodeName": "http:\/\/host.docker.internal:5001\/",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "12",
+							"uri": "http://host.docker.internal:5001/audit?limit=50",
+							"nodeName": "http:\/\/host.docker.internal:5001\/audit (limit)",
+							"method": "GET",
+							"param": "",
+							"attack": "",
+							"evidence": "no-store",
+							"otherinfo": ""
+						},
+						{
+							"id": "11",
 							"uri": "http://host.docker.internal:5001/auth/me",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/me",
 							"method": "GET",
@@ -507,17 +477,7 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "158",
-							"uri": "http://host.docker.internal:5001/analyze",
-							"nodeName": "http:\/\/host.docker.internal:5001\/analyze ()({logs:[{timestamp,username,source_ip,message}]})",
-							"method": "POST",
-							"param": "",
-							"attack": "",
-							"evidence": "no-store",
-							"otherinfo": ""
-						},
-						{
-							"id": "156",
+							"id": "10",
 							"uri": "http://host.docker.internal:5001/auth/login",
 							"nodeName": "http:\/\/host.docker.internal:5001\/auth\/login ()({username,password})",
 							"method": "POST",
@@ -527,19 +487,9 @@
 							"otherinfo": ""
 						},
 						{
-							"id": "155",
-							"uri": "http://host.docker.internal:5001/ioc",
-							"nodeName": "http:\/\/host.docker.internal:5001\/ioc ()([{timestamp,username,source_ip,message}..])",
-							"method": "POST",
-							"param": "",
-							"attack": "",
-							"evidence": "no-store",
-							"otherinfo": ""
-						},
-						{
-							"id": "153",
-							"uri": "http://host.docker.internal:5001/upload",
-							"nodeName": "http:\/\/host.docker.internal:5001\/upload ()(multipart:file)",
+							"id": "1383",
+							"uri": "http://host.docker.internal:5001/parse",
+							"nodeName": "http:\/\/host.docker.internal:5001\/parse ()(multipart:file)",
 							"method": "POST",
 							"param": "",
 							"attack": "",
@@ -554,7 +504,7 @@
 					"reference": "<p>https://datatracker.ietf.org/doc/html/rfc7234</p><p>https://datatracker.ietf.org/doc/html/rfc7231</p><p>https://www.w3.org/Protocols/rfc2616/rfc2616-sec13.html</p>",
 					"cweid": "524",
 					"wascid": "13",
-					"sourceid": "4"
+					"sourceid": "6"
 				}
 			]
 		}

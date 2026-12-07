@@ -228,3 +228,11 @@ body {
     padding: 0 !important;
   }
 }
+
+/* Dashboard column spans (moved out of inline styles, which cannot contain @media rules) */
+.span-eight { grid-column: span 8; }
+.span-four { grid-column: span 4; }
+@media (max-width: 1024px) {
+  .span-eight,
+  .span-four { grid-column: span 12; }
+}
