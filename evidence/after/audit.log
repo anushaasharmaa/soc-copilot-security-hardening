@@ -1,0 +1,849 @@
+{"time": "2026-12-07T07:46:02.122002Z", "action": "auth.denied", "outcome": "unauthenticated", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:02.128625Z", "action": "auth.denied", "outcome": "unauthenticated", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/analyze"}}
+{"time": "2026-12-07T07:46:14.207055Z", "action": "auth.login", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:46:14.224828Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:14.260658Z", "action": "upload", "outcome": "rejected", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"reason": "The file contains binary data; only text log files are accepted"}}
+{"time": "2026-12-07T07:46:19.878651Z", "action": "upload", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "case-001.txt", "stored_as": "9eaf38d8e756459682c25f62e393c60c.txt", "sha256": "b8acef5a94698866963047228d6f6437475286c9b88e14f30b9fdfca4e3a73d2", "file_size": "18 bytes"}}
+{"time": "2026-12-07T07:46:19.887159Z", "action": "upload", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "case-001.txt", "stored_as": "15fa3c0ab17840e3bf47af711f06000f.txt", "sha256": "314cbe4410c173d9716307a8d25f58f61f3afe467a47f0272020ff3db29a17b2", "file_size": "9 bytes"}}
+{"time": "2026-12-07T07:46:19.909498Z", "action": "upload", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "tmp_pbl-after.txt", "stored_as": "bdab373a01cd4a0a93a8f6a83cb4c891.txt", "sha256": "6b0c88cf26fdc3f8f241dfd30f3877d2834cd345a129399bd771c6cbb34856b4", "file_size": "84 bytes"}}
+{"time": "2026-12-07T07:46:19.918241Z", "action": "upload", "outcome": "rejected", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:46:27.056126Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.064097Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.072356Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.079301Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.086047Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.093189Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.099884Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.106753Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.113314Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.119775Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.126835Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.133617Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.140431Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.147168Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.153791Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.160698Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.167196Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.173953Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.180637Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.187128Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.193898Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.200463Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.207138Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.213617Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.220205Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.227058Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.233672Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.240605Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.247139Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.253580Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.260371Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.266790Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.273873Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.280759Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.287368Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.295008Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.301942Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.309047Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.315705Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.322834Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.329661Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.336598Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.343757Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.350409Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.357358Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.363984Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.370781Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.377991Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.384727Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.391902Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.398445Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.405434Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.412103Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "auth.txt", "events": 1}}
+{"time": "2026-12-07T07:46:27.418973Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.425802Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.432162Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.438813Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.445263Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.451745Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.458702Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.465027Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.471507Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.479049Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.485977Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.493112Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.499517Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.506044Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.512173Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.518297Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.524916Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.531169Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.537771Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.544041Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.550231Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.556546Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.562707Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.569122Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.575545Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.581734Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.588074Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.594341Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.600563Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.606977Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.613131Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.619274Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.625794Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.631978Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.638364Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.644519Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.650670Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.658820Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.665004Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.671471Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.677643Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.683797Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.690161Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.696323Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.702764Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.709137Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.715193Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/parse"}}
+{"time": "2026-12-07T07:46:27.782982Z", "action": "auth.login", "outcome": "failure", "user": "admin1", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:46:27.850605Z", "action": "auth.login", "outcome": "failure", "user": "admin1", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:46:27.918076Z", "action": "auth.login", "outcome": "failure", "user": "admin1", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:46:27.985011Z", "action": "auth.login", "outcome": "failure", "user": "admin1", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:46:27.993401Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:46:28.000105Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:46:28.007099Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:46:28.013613Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:46:28.020022Z", "action": "auth.denied", "outcome": "forbidden", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"path": "/audit"}}
+{"time": "2026-12-07T07:46:28.055138Z", "action": "auth.denied", "outcome": "unauthenticated", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/audit"}}
+{"time": "2026-12-07T07:46:28.061236Z", "action": "auth.denied", "outcome": "unauthenticated", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/me"}}
+{"time": "2026-12-07T07:50:13.117316Z", "action": "auth.login", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.239016Z", "action": "auth.login", "outcome": "failure", "user": "analyst1", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.360632Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.371746Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.513237Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.512703Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.535034Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.535155Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.550231Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.552288Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.566213Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.566042Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.584135Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.584409Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.603929Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.604288Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.624898Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.629805Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.636876Z", "action": "auth.login", "outcome": "failure", "user": "http://www.google.com/", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.662240Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.664650Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.697223Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.700164Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.720610Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.722926Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.742511Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.750673Z", "action": "auth.login", "outcome": "failure", "user": "http://www.google.com:80/", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.771197Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.786176Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.797246Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.824575Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.843972Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.854944Z", "action": "auth.login", "outcome": "failure", "user": "http://www.google.com", "role": null, "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:42.862631Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:42.863294Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.916457Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:42.919331Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.973451Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:42.971980Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:42.996429Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:42.997948Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.027963Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.031108Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.071204Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.086533Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.108030Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.132196Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.133679Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.166417Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.168049Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.207334Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.231316Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.249848Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.257490Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.285243Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.290449Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.332027Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.375962Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.394479Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.408332Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.421819Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.431002Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.443333Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.457237Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.645996Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.650376Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.653860Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.656748Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.658168Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.665385Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.664906Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.664720Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.674172Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.673994Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.676896Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.687675Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.688605Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.689169Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.694894Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.699212Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.699979Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.704060Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.707281Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.708343Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.710909Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.711548Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.713378Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.718313Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.719292Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.719805Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.723422Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.727250Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.727598Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.728580Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.739693Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.742429Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.748877Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.750010Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.754998Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.755488Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.758942Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.759588Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.762926Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.764416Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.766542Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.769913Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.770483Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.775904Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.776369Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.779272Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.783052Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.787887Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.792261Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.800035Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.810450Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.816258Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.821687Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.825821Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:43.956103Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.958914Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.968090Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.969034Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file selected for uploading"}}
+{"time": "2026-12-07T07:50:43.983882Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:43.989133Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:43.990477Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:43.997640Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.000581Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.001652Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file selected for uploading"}}
+{"time": "2026-12-07T07:50:44.009035Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.011170Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.014228Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.018660Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.020691Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.024112Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.026840Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.028128Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.033048Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.034605Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.044445Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.051777Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.058509Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.066300Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.163384Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.166612Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.168707Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.173408Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.174688Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.182853Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.188189Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file selected for uploading"}}
+{"time": "2026-12-07T07:50:44.200313Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.201588Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.202354Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.214941Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.215996Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.225214Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.226075Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.226912Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.233158Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.233765Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.239721Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.241496Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.243744Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.244274Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.247916Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.256899Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.257260Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.265519Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.267297Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.268086Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.273210Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.274398Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.278842Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.280145Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.284722Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.285521Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.287688Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.292667Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.296533Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.297708Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.303906Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.304240Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.306646Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.311235Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.312131Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.318843Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.319212Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.323432Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.323648Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.325741Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.327698Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.329183Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.332864Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.333883Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.339153Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.340227Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.341183Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.346054Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.346884Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.347234Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.352749Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.352481Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.355067Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.357412Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.359226Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.362237Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.362959Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.364004Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.368933Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.369592Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.369922Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.375187Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.376458Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.377787Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.381736Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.382963Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.384769Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.387578Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.389137Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.389302Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.391686Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.395988Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.396794Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.397291Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.401427Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.402012Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.404603Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.408958Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.409402Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.411354Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.414985Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.416569Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.421422Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.422795Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.427688Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.426794Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.428335Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.434179Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.434467Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.439500Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.440978Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.452353Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.452845Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.452987Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.457954Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.458791Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.461915Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.462799Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.468196Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.469076Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.470336Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.473198Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.479026Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.486071Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.488214Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.493706Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.498572Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.502792Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.504627Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.510661Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.516548Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.520834Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.525389Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.530623Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.535557Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.542126Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.545729Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.549425Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.553376Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.557212Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.561330Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.565001Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.570522Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.575095Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.578740Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.582516Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.586440Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.816245Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.818608Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file selected for uploading"}}
+{"time": "2026-12-07T07:50:44.830798Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.831687Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.832006Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.842336Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.843610Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.844191Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.852767Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.854059Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.855219Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.857384Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.862887Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.863688Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.864005Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.867735Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.870398Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file selected for uploading"}}
+{"time": "2026-12-07T07:50:44.870517Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.872925Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.875092Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.876784Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.878297Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.883748Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.885077Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.886877Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.888339Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.893264Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.895056Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.897937Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:44.900811Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.901251Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.907987Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.908356Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.911643Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.913015Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.917113Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.916710Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:44.921741Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.925167Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.932506Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:44.937881Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.941830Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.944737Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.949425Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.954735Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.960408Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.965099Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:44.969648Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:45.057842Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.058226Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.073856Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.073738Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.074431Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.091353Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.092180Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.091610Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.098480Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.100253Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.100678Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.104285Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.106216Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.109801Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.111724Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.111537Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.113965Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.117286Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.117473Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.117833Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.127013Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.127891Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.128789Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.134528Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.135191Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.136304Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.139173Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.141050Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.141982Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.142424Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.146446Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.147117Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.148444Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.152651Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.158523Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.159079Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.159705Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.171000Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.171782Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.171618Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.186215Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.187537Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.187977Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.196861Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.197936Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.198912Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.207178Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.208851Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.211247Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.222576Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.224386Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.225769Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.238445Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.240743Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.243779Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.290390Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.291498Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.297325Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.301775Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.303572Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.314689Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.319504Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.320886Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.333224Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.333832Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.343181Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.341937Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.350190Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.349530Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.359990Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.360793Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.364687Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.371176Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.370518Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.379032Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.379621Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.385097Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.387040Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.395866Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.396882Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.402666Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.403152Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.409423Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.411348Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.420835Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.425143Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.428541Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.434681Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.438432Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.447954Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.450841Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.455794Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.460692Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.472377Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.490084Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.499343Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:45.504279Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.510367Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.516917Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.524163Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.530577Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.534624Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.541058Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:45.548345Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.554588Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.559442Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.565392Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.571997Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.576245Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.579595Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:45.583577Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.587920Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.593802Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.598471Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.836958Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.837974Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file selected for uploading"}}
+{"time": "2026-12-07T07:50:45.843967Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.846972Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.847518Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.849496Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.852095Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.854544Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.855035Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.858203Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.858871Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.862294Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.863624Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.865014Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.869639Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.874392Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:45.877709Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:45.880500Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:45.948591Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.948053Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.951026Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.955845Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.956539Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.958871Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.961823Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.965083Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.965567Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.968109Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.970361Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.973986Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.974160Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.975226Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.980398Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.982757Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.985213Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.985411Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.990102Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.990902Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.992760Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:45.996518Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:45.996090Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:45.998372Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.001677Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.003370Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.007203Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.009982Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.011364Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.013207Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.013552Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.016742Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.017327Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.018476Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.022147Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.026108Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.026534Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.026694Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.034071Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.035167Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.049819Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.049759Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.049187Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.060500Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.062261Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.067247Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:46.073958Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.074714Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.084299Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.087698Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.094223Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.098071Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.103525Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.104721Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.109552Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.111042Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.117453Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.119827Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.127861Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.130253Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.135410Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.134730Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.142047Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.144221Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.149692Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.151948Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.154123Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:46.158931Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.164666Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.168587Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:46.175958Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.180043Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.188218Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.197873Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.207449Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.273487Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.294577Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.302885Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.318936Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.335621Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.346931Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.354305Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.363689Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:46.378024Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.075082Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.079468Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.080651Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.099001Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.101404Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.101497Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.118082Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.119793Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.121328Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.141147Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.142824Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.145728Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.155625Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.156554Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.156791Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.169085Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.170763Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.170922Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.177676Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.179290Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.179688Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.184053Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.186356Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.187443Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.191553Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.193251Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.192975Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.196520Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.197081Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.200627Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.201409Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.203568Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.208164Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.212113Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.212538Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.212688Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.220747Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.221466Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.224189Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.227413Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.229359Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.233115Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.234925Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.236451Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.240565Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.241085Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.254792Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.255265Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.259796Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.260994Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.264602Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.269849Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.270329Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.275453Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.278698Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.281305Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.284395Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.288944Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.293972Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.298687Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.304777Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.310001Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.315038Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.320744Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.325692Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.331501Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.335090Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.340419Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.344703Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.348284Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.351448Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.354745Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.504815Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.505716Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.509329Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.520746Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.521056Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.526425Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.545500Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.549143Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.552449Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.554503Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.555636Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.559208Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.560381Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.564473Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.563736Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.565688Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.569531Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.572610Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.573471Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.574069Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.580705Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.587637Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.592413Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.597646Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.629225Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.633016Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.635116Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.636842Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.638823Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.643410Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.644120Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.645493Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.647839Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.649341Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.653112Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.654181Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.656470Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.659492Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.662530Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.662760Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.662930Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.667879Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.669072Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.669527Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.675502Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.676031Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.678885Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.682735Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.685018Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.685398Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.700376Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.701014Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.705605Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.705751Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.710264Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.710643Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.715488Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.717328Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.726613Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.732852Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.738881Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.741825Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.745479Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.749468Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.753776Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.757751Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file part in the request"}}
+{"time": "2026-12-07T07:50:47.882548Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.886228Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.890441Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.891416Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:47.895529Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.899195Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.929250Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.935618Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.941755Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.947626Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.956937Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.961151Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:47.995993Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:47.997279Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.003503Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.014178Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.015396Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.015680Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.024894Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.027679Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.027997Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.032301Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.034866Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.035184Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "No file selected for uploading"}}
+{"time": "2026-12-07T07:50:48.038808Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.041207Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.043243Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.047462Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.052008Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.054771Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.054487Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.059791Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.061561Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.069669Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.070364Z", "action": "audit.read", "outcome": "success", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:50:48.071529Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.076916Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.079344Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.088752Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.087903Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.092984Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.093234Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:50:48.096340Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:50:48.096730Z", "action": "upload", "outcome": "rejected", "user": "admin1", "role": "admin", "ip": "127.0.0.1", "detail": {"reason": "Allowed file types are txt, json, csv"}}
+{"time": "2026-12-07T07:51:03.744642Z", "action": "rate_limit.exceeded", "outcome": "blocked", "user": null, "role": null, "ip": "127.0.0.1", "detail": {"path": "/auth/login"}}
+{"time": "2026-12-07T07:51:46.561540Z", "action": "auth.login", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {}}
+{"time": "2026-12-07T07:52:22.727384Z", "action": "upload", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "sample_injected_auth.txt", "stored_as": "5e487d8a7b254279ba558487b9aa72cd.txt", "sha256": "a28c7af3f98a1c6911944b9a6cb9acb1abe4d143f73159ffe527dde5931ed4b5", "file_size": "979 bytes"}}
+{"time": "2026-12-07T07:52:22.737958Z", "action": "parse", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"filename": "sample_injected_auth.txt", "events": 10}}
+{"time": "2026-12-07T07:52:28.906655Z", "action": "ioc.extract", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"counts": {"ips": 1, "domains": 0, "urls": 0, "emails": 0, "hashes": 0, "cves": 0}}}
+{"time": "2026-12-07T07:52:40.018315Z", "action": "threat.analyze", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"severity": "High", "risk_score": 75, "prompt_injection_suspected": true}}
+{"time": "2026-12-07T07:53:05.486606Z", "action": "report.generate", "outcome": "success", "user": "analyst1", "role": "analyst", "ip": "127.0.0.1", "detail": {"report_id": "IR-20261207-EB0A5816", "severity": "High"}}

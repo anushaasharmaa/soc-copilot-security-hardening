@@ -1,0 +1,11 @@
+== P8 PNG image renamed to image.txt
+./frontend/src/assets/hero.png: PNG image data, 343 x 361, 8-bit colormap, non-interlaced
+{
+  "file_size": "12.75 KB",
+  "file_type": "txt",
+  "filename": "image.txt",
+  "status": "uploaded",
+  "upload_time": "2026-12-07T07:26:08Z"
+}
+
+HTTP 200

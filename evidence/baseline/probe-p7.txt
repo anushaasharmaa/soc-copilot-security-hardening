@@ -1,0 +1,10 @@
+== P7 25 MB upload accepted?
+{
+  "file_size": "25.00 MB",
+  "file_type": "txt",
+  "filename": "big.txt",
+  "status": "uploaded",
+  "upload_time": "2026-12-07T07:25:18Z"
+}
+
+HTTP 200

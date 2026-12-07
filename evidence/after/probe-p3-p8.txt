@@ -1,0 +1,26 @@
+== Login as analyst1: token received (91 chars, not shown)
+== P3b /parse with valid token
+[{"destination_ip":null,"event_id":null,"event_type":null,"hostname":null,"message":"Jan 10 10:00:01 web sshd[1]: Failed password for root from 203.0.113.9 port 22 ssh2","process_id":"1","process_name":"sshd","source_ip":"203.0.113.9","timestamp":"Jan 10 10:00:01","username":"root"}]
+
+HTTP 200
+
+== P5 /analyze with JSON null
+{"error":"Request body must be a JSON object"}
+
+HTTP 400
+== P5b /report with malformed JSON (ZAP finding F11a)
+{"error":"Request body must be a JSON object"}
+
+HTTP 400
+== P6 /ioc with no API key
+{"error":"The AI analysis service is not configured on this server."}
+
+HTTP 503
+== P7 25 MB upload
+{"error":"File or request too large (limit 5 MB)."}
+
+HTTP 413
+== P8 PNG renamed image.txt
+{"error":"The file contains binary data; only text log files are accepted"}
+
+HTTP 400

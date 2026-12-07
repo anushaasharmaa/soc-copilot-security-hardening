@@ -1,0 +1,17 @@
+== P10 upload with filename containing ../ segments
+{
+  "file_size": "3.24 KB",
+  "file_type": "txt",
+  "filename": "tmp_pbl-probe.txt",
+  "status": "uploaded",
+  "upload_time": "2026-12-07T07:26:03Z"
+}
+
+HTTP 200
+result: nothing written outside data/uploads
+== P11 upload with .py extension
+{
+  "error": "Allowed file types are txt, json, csv"
+}
+
+HTTP 400

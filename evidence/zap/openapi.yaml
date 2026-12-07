@@ -1,0 +1,92 @@
+openapi: 3.0.3
+info:
+  title: SOC Copilot backend (local test instance)
+  version: baseline
+  description: Written by hand from backend/routes/*.py so OWASP ZAP can discover and test every endpoint.
+servers:
+  - url: http://host.docker.internal:5001
+paths:
+  /:
+    get:
+      summary: Health check
+      responses:
+        "200": { description: OK }
+  /upload:
+    post:
+      summary: Upload a log file (txt, json, csv)
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file: { type: string, format: binary }
+      responses:
+        "200": { description: Uploaded }
+        "400": { description: Validation error }
+  /parse:
+    post:
+      summary: Parse a log file into standard events
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file: { type: string, format: binary }
+      responses:
+        "200": { description: Parsed events }
+  /ioc:
+    post:
+      summary: Extract indicators of compromise from parsed events
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: array
+              items: { $ref: "#/components/schemas/Event" }
+      responses:
+        "200": { description: IOCs }
+  /analyze:
+    post:
+      summary: Threat analysis of parsed events
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                logs:
+                  type: array
+                  items: { $ref: "#/components/schemas/Event" }
+      responses:
+        "200": { description: Analysis }
+  /report:
+    post:
+      summary: Generate incident report
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                analysis: { type: object, example: { attack_type: "Brute Force", severity: "High" } }
+                logs:
+                  type: array
+                  items: { $ref: "#/components/schemas/Event" }
+      responses:
+        "200": { description: Report }
+components:
+  schemas:
+    Event:
+      type: object
+      properties:
+        timestamp: { type: string, example: "Jan 10 10:00:01" }
+        username: { type: string, example: "root" }
+        source_ip: { type: string, example: "203.0.113.9" }
+        message: { type: string, example: "Failed password for root" }

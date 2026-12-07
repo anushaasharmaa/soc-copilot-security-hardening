@@ -1,0 +1,17 @@
+== P12 100 rapid requests to /parse (limit 60/min per user), status code counts
+  53 200
+  47 429
+== P13 login brute force: 8 wrong passwords for admin1
+401 401 401 401 429 429 429 429 
+== P14 analyst token on admin-only /audit
+{"error":"You do not have permission for this action"}
+
+HTTP 403
+== P15 forged token: payload changed to role admin, old signature kept
+{"error":"Authentication required"}
+
+HTTP 401
+== P16 random garbage token
+{"error":"Authentication required"}
+
+HTTP 401

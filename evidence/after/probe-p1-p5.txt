@@ -1,0 +1,45 @@
+== P1 GET / headers
+HTTP/1.1 200 OK
+Server: SOC-Copilot 
+Date: Mon, 07 Dec 2026 07:46:02 GMT
+Content-Type: application/json
+Content-Length: 34
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Cache-Control: no-store
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Cross-Origin-Resource-Policy: same-site
+Access-Control-Allow-Origin: http://127.0.0.1:5173
+Vary: Origin
+Connection: close
+
+== P2 CORS preflight from https://evil.example
+HTTP/1.1 200 OK
+Server: SOC-Copilot 
+Date: Mon, 07 Dec 2026 07:46:02 GMT
+Content-Type: text/html; charset=utf-8
+Allow: POST, OPTIONS
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
+Referrer-Policy: no-referrer
+Cache-Control: no-store
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+Cross-Origin-Resource-Policy: same-site
+Content-Length: 0
+Connection: close
+
+== P4 debugger console
+{"error":"Not Found"}
+
+HTTP 404
+== P3 /parse with no credentials
+{"error":"Authentication required"}
+
+HTTP 401
+== P5 /analyze with JSON null (no token)
+{"error":"Authentication required"}
+
+HTTP 401

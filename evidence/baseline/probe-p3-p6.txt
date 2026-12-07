@@ -1,0 +1,31 @@
+== P3 /parse with no credentials or session
+[
+  {
+    "destination_ip": null,
+    "event_id": null,
+    "event_type": null,
+    "hostname": null,
+    "message": "Jan 10 10:00:01 web sshd[1]: Failed password for root from 203.0.113.9 port 22 ssh2",
+    "process_id": "1",
+    "process_name": "sshd",
+    "source_ip": "203.0.113.9",
+    "timestamp": "Jan 10 10:00:01",
+    "username": "root"
+  }
+]
+
+HTTP 200
+
+== P5 /analyze with JSON body null
+{
+  "error": "An internal server error occurred: argument of type 'NoneType' is not iterable"
+}
+
+HTTP 500
+== P6 /ioc with no API key set
+{
+  "details": "Gemini API key is missing. Please set GEMINI_API_KEY in your environment.",
+  "error": "Gemini API service is not configured. Please ensure GEMINI_API_KEY is defined."
+}
+
+HTTP 503

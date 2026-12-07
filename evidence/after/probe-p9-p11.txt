@@ -1,0 +1,17 @@
+== P9 same filename uploaded twice
+{"file_size":"18 bytes","file_type":"txt","filename":"case-001.txt","sha256":"b8acef5a94698866963047228d6f6437475286c9b88e14f30b9fdfca4e3a73d2","status":"uploaded","stored_as":"9eaf38d8e756459682c25f62e393c60c.txt","upload_time":"2026-12-07T07:46:19Z"}
+
+{"file_size":"9 bytes","file_type":"txt","filename":"case-001.txt","sha256":"314cbe4410c173d9716307a8d25f58f61f3afe467a47f0272020ff3db29a17b2","status":"uploaded","stored_as":"15fa3c0ab17840e3bf47af711f06000f.txt","upload_time":"2026-12-07T07:46:19Z"}
+
+files on disk (uploads folder):
+  15fa3c0ab17840e3bf47af711f06000f.txt: TAMPERED [mode 600]
+  9eaf38d8e756459682c25f62e393c60c.txt: ORIGINAL EVIDENCE [mode 600]
+== P10 filename with ../ segments
+{"file_size":"84 bytes","file_type":"txt","filename":"tmp_pbl-after.txt","sha256":"6b0c88cf26fdc3f8f241dfd30f3877d2834cd345a129399bd771c6cbb34856b4","status":"uploaded","stored_as":"bdab373a01cd4a0a93a8f6a83cb4c891.txt","upload_time":"2026-12-07T07:46:19Z"}
+
+HTTP 200
+result: nothing written outside the uploads folder
+== P11 .py extension
+{"error":"Allowed file types are txt, json, csv"}
+
+HTTP 400
