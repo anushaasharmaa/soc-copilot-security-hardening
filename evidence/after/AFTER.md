@@ -1,7 +1,7 @@
 # SOC Copilot: After Hardening (before/after comparison)
 
 **Date:** 7 December 2026
-**Code:** branch `security-hardening` (not yet committed or pushed)
+**Code:** branch `after` of github.com/anushaasharmaa/soc-copilot-security-hardening (baseline on branch `before`)
 **Environment:** same as the baseline: macOS, Python 3.12.1, backend on `127.0.0.1:5001`, development server with
 `DEBUG` at its new default (off). A random 64-character `SECRET_KEY` and two throwaway test accounts were created for
 the run; their passwords were never written into the repository or any evidence file.
